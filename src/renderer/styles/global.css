@@ -57,10 +57,6 @@ body {
   margin-bottom: 16px;
 }
 
-.login-hint {
-  margin-top: -8px;
-}
-
 .app-shell {
   min-height: 100vh;
 }
